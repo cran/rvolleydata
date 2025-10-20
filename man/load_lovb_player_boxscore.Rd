@@ -12,34 +12,40 @@ load_lovb_player_boxscore(seasons = NULL)
 \value{
 A data frame containing the player boxscore data for the specified seasons.\tabular{ll}{
    Column Name \tab Type \cr
-   match_id \tab dbl \cr
-   season \tab dbl \cr
+   match_id \tab int \cr
+   season \tab int \cr
    match_datetime \tab chr \cr
-   player_id \tab dbl \cr
-   player_name \tab chr \cr
-   first_name \tab chr \cr
-   last_name \tab chr \cr
-   jersey_number \tab dbl \cr
-   primary_position \tab dbl \cr
-   roster_status \tab chr \cr
-   is_foreign \tab lgl \cr
-   is_confederation \tab lgl \cr
-   is_captain \tab lgl \cr
-   is_libero \tab lgl \cr
-   set_1_is_starter \tab lgl \cr
-   set_1_starting_position \tab dbl \cr
-   set_2_is_starter \tab lgl \cr
-   set_2_starting_position \tab dbl \cr
-   set_3_is_starter \tab lgl \cr
-   set_3_starting_position \tab dbl \cr
-   set_4_is_starter \tab lgl \cr
-   set_4_starting_position \tab dbl \cr
-   set_5_is_starter \tab lgl \cr
-   set_5_starting_position \tab dbl \cr
+   team_involved \tab chr \cr
    team_name \tab chr \cr
-   team_short_name \tab chr \cr
-   team_code \tab chr \cr
-   team_color \tab chr \cr
+   player_lastname \tab chr \cr
+   player_firstname \tab chr \cr
+   sets_played \tab int \cr
+   is_captain \tab lgl \cr
+   number \tab chr \cr
+   libero \tab int \cr
+   set_number \tab int \cr
+   serves \tab int \cr
+   serve_errors \tab int \cr
+   serve_aces \tab int \cr
+   serve_efficiency \tab dbl \cr
+   attack_attempts \tab int \cr
+   attack_errors \tab int \cr
+   attack_kills \tab int \cr
+   attack_success_ratio \tab dbl \cr
+   attack_efficiency \tab dbl \cr
+   receptions \tab int \cr
+   reception_errors \tab int \cr
+   positive_reception_ratio \tab dbl \cr
+   perfect_reception_ratio \tab dbl \cr
+   block_points \tab int \cr
+   block_touches \tab int \cr
+   earned_points \tab int \cr
+   net_points \tab int \cr
+   assists \tab int \cr
+   successful_digs \tab int \cr
+   id \tab chr \cr
+   spike_hp \tab int \cr
+   points \tab int \cr
 }
 }
 \description{

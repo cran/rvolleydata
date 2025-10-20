@@ -12,7 +12,7 @@
 
 <meta name="author" content="Matthew Chow" />
 
-<meta name="date" content="2025-08-27" />
+<meta name="date" content="2025-10-20" />
 
 <title>How to use rvolleydata</title>
 
@@ -340,7 +340,7 @@ code > span.er { color: #a61717; background-color: #e3d2d2; }
 
 <h1 class="title toc-ignore">How to use <code>rvolleydata</code></h1>
 <h4 class="author">Matthew Chow</h4>
-<h4 class="date">2025-08-27</h4>
+<h4 class="date">2025-10-20</h4>
 
 
 
@@ -387,7 +387,7 @@ Pro (LOVB) schedules.</p>
 <div id="player-info" class="section level3">
 <h3>Player Info</h3>
 <p>Use <code>load_aupvb_player_info</code> to access Athletes Unlimited
-Pro Volleyball (AUPV) player information.</p>
+Pro Volleyball (AUPVB) player information.</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a>load_aupvb_player_info <span class="ot">&lt;-</span> <span class="fu">load_aupvb_player_info</span>(<span class="dv">2024</span>)</span>
 <span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_aupvb_player_info)</span>
 <span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a><span class="co">#&gt; Rows: 648</span></span>
@@ -449,7 +449,7 @@ Pro Volleyball (AUPV) player information.</p>
 <div id="leaderboards" class="section level3">
 <h3>Leaderboards</h3>
 <p>Use <code>load_aupvb_leaderboards</code> to access Athletes Unlimited
-Pro Volleyball (AUPV) leaderboards.</p>
+Pro Volleyball (AUPVB) leaderboards.</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a>load_aupvb_leaderboards <span class="ot">&lt;-</span> <span class="fu">load_aupvb_leaderboards</span>(<span class="dv">2024</span>)</span>
 <span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_aupvb_leaderboards)</span>
 <span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a><span class="co">#&gt; Rows: 660</span></span>
@@ -513,7 +513,7 @@ Pro Volleyball (AUPV) leaderboards.</p>
 <span id="cb5-61"><a href="#cb5-61" tabindex="-1"></a><span class="co">#&gt; $ competitor_id                      &lt;dbl&gt; 500, 500, 500, 500, 499, 500, 500, …</span></span>
 <span id="cb5-62"><a href="#cb5-62" tabindex="-1"></a><span class="co">#&gt; $ player_id                          &lt;dbl&gt; 986, 1025, 992, 277, 996, 220, 223,…</span></span>
 <span id="cb5-63"><a href="#cb5-63" tabindex="-1"></a><span class="co">#&gt; $ player_slug                        &lt;chr&gt; &quot;khat-bell&quot;, &quot;marlie-monserez&quot;, &quot;cl…</span></span>
-<span id="cb5-64"><a href="#cb5-64" tabindex="-1"></a><span class="co">#&gt; $ uniform_number_display             &lt;chr&gt; &quot;18&quot;, &quot;33&quot;, &quot;21&quot;, &quot;1&quot;, &quot;19&quot;, &quot;46&quot;, …</span></span>
+<span id="cb5-64"><a href="#cb5-64" tabindex="-1"></a><span class="co">#&gt; $ uniform_number_display             &lt;dbl&gt; 18, 33, 21, 1, 19, 46, 16, 48, 17, …</span></span>
 <span id="cb5-65"><a href="#cb5-65" tabindex="-1"></a><span class="co">#&gt; $ overall_rank                       &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, …</span></span>
 <span id="cb5-66"><a href="#cb5-66" tabindex="-1"></a><span class="co">#&gt; $ overall_rank_change                &lt;dbl&gt; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,…</span></span>
 <span id="cb5-67"><a href="#cb5-67" tabindex="-1"></a><span class="co">#&gt; $ total_au_points                    &lt;dbl&gt; 282, 272, 257, 244, 230, 220, 171, …</span></span>
@@ -528,7 +528,7 @@ Pro Volleyball (AUPV) leaderboards.</p>
 <div id="play-by-play" class="section level3">
 <h3>Play-by-Play</h3>
 <p>Use <code>load_aupvb_pbp</code> to access Athletes Unlimited Pro
-Volleyball (AUPV) play-by-play data.</p>
+Volleyball (AUPVB) play-by-play data.</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a>load_aupvb_pbp <span class="ot">&lt;-</span> <span class="fu">load_aupvb_pbp</span>(<span class="dv">2024</span>)</span>
 <span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_aupvb_pbp)</span>
 <span id="cb6-3"><a href="#cb6-3" tabindex="-1"></a><span class="co">#&gt; Rows: 30,507</span></span>
@@ -612,12 +612,12 @@ Pro (LOVB) officials data.</p>
 <span id="cb8-11"><a href="#cb8-11" tabindex="-1"></a><span class="co">#&gt; $ last_name      &lt;chr&gt; &quot;PRATER&quot;, &quot;ROFF&quot;, &quot;SEVOR&quot;, &quot;PRATER&quot;, &quot;MIFFLIN&quot;, &quot;SMITH …</span></span>
 <span id="cb8-12"><a href="#cb8-12" tabindex="-1"></a><span class="co">#&gt; $ level          &lt;chr&gt; &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;, &quot;AAA&quot;,…</span></span></code></pre></div>
 </div>
-<div id="player-boxscores" class="section level3">
-<h3>Player Boxscores</h3>
-<p>Use <code>load_lovb_player_boxscore</code> to access League One
-Volleyball Pro (LOVB) player boxscores.</p>
-<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a>load_lovb_player_boxscore <span class="ot">&lt;-</span> <span class="fu">load_lovb_player_boxscore</span>(<span class="dv">2025</span>)</span>
-<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_lovb_player_boxscore)</span>
+<div id="player-info-1" class="section level3">
+<h3>Player Info</h3>
+<p>Use <code>load_lovb_player_info</code> to access League One
+Volleyball Pro (LOVB) player information.</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a>load_lovb_player_info <span class="ot">&lt;-</span> <span class="fu">load_lovb_player_info</span>(<span class="dv">2025</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_lovb_player_info)</span>
 <span id="cb9-3"><a href="#cb9-3" tabindex="-1"></a><span class="co">#&gt; Rows: 1,846</span></span>
 <span id="cb9-4"><a href="#cb9-4" tabindex="-1"></a><span class="co">#&gt; Columns: 28</span></span>
 <span id="cb9-5"><a href="#cb9-5" tabindex="-1"></a><span class="co">#&gt; $ match_id                &lt;dbl&gt; 2161068, 2161068, 2161068, 2161068, 2161068, 2…</span></span>
@@ -723,6 +723,80 @@ Pro (LOVB) events log data.</p>
 <span id="cb11-51"><a href="#cb11-51" tabindex="-1"></a><span class="co">#&gt; $ staff_first_name                &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA…</span></span>
 <span id="cb11-52"><a href="#cb11-52" tabindex="-1"></a><span class="co">#&gt; $ staff_last_name                 &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA…</span></span>
 <span id="cb11-53"><a href="#cb11-53" tabindex="-1"></a><span class="co">#&gt; $ staff_type                      &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA…</span></span></code></pre></div>
+</div>
+<div id="player-boxscores" class="section level3">
+<h3>Player Boxscores</h3>
+<p>Use <code>load_lovb_player_boxscore</code> to access League One
+Volleyball Pro (LOVB) player boxscore data.</p>
+<div class="sourceCode" id="cb12"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" tabindex="-1"></a>load_lovb_player_boxscores <span class="ot">&lt;-</span> <span class="fu">load_lovb_player_boxscore</span>(<span class="dv">2025</span>)</span>
+<span id="cb12-2"><a href="#cb12-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_lovb_player_boxscores)</span>
+<span id="cb12-3"><a href="#cb12-3" tabindex="-1"></a><span class="co">#&gt; Rows: 1,846</span></span>
+<span id="cb12-4"><a href="#cb12-4" tabindex="-1"></a><span class="co">#&gt; Columns: 28</span></span>
+<span id="cb12-5"><a href="#cb12-5" tabindex="-1"></a><span class="co">#&gt; $ match_id                &lt;dbl&gt; 2161068, 2161068, 2161068, 2161068, 2161068, 2…</span></span>
+<span id="cb12-6"><a href="#cb12-6" tabindex="-1"></a><span class="co">#&gt; $ season                  &lt;dbl&gt; 2025, 2025, 2025, 2025, 2025, 2025, 2025, 2025…</span></span>
+<span id="cb12-7"><a href="#cb12-7" tabindex="-1"></a><span class="co">#&gt; $ match_datetime          &lt;dttm&gt; 2025-01-09 00:30:00, 2025-01-09 00:30:00, 202…</span></span>
+<span id="cb12-8"><a href="#cb12-8" tabindex="-1"></a><span class="co">#&gt; $ player_id               &lt;dbl&gt; 2344566, 2344565, 2344568, 2344571, 2344564, 2…</span></span>
+<span id="cb12-9"><a href="#cb12-9" tabindex="-1"></a><span class="co">#&gt; $ player_name             &lt;chr&gt; &quot;Piyanut Pannoy&quot;, &quot;Marta Bechis&quot;, &quot;Jessica Riv…</span></span>
+<span id="cb12-10"><a href="#cb12-10" tabindex="-1"></a><span class="co">#&gt; $ first_name              &lt;chr&gt; &quot;Piyanut&quot;, &quot;Marta&quot;, &quot;Jessica&quot;, &quot;Kayla&quot;, &quot;Iga&quot;,…</span></span>
+<span id="cb12-11"><a href="#cb12-11" tabindex="-1"></a><span class="co">#&gt; $ last_name               &lt;chr&gt; &quot;Pannoy&quot;, &quot;Bechis&quot;, &quot;Rivero Marin&quot;, &quot;Haneline&quot;…</span></span>
+<span id="cb12-12"><a href="#cb12-12" tabindex="-1"></a><span class="co">#&gt; $ jersey_number           &lt;dbl&gt; 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,…</span></span>
+<span id="cb12-13"><a href="#cb12-13" tabindex="-1"></a><span class="co">#&gt; $ primary_position        &lt;dbl&gt; 1, 5, 2, 4, 4, 5, 4, 5, 2, 4, 4, 1, 3, 3, 2, 2…</span></span>
+<span id="cb12-14"><a href="#cb12-14" tabindex="-1"></a><span class="co">#&gt; $ roster_status           &lt;chr&gt; &quot;active&quot;, &quot;active&quot;, &quot;active&quot;, &quot;active&quot;, &quot;activ…</span></span>
+<span id="cb12-15"><a href="#cb12-15" tabindex="-1"></a><span class="co">#&gt; $ is_foreign              &lt;lgl&gt; TRUE, TRUE, TRUE, FALSE, TRUE, FALSE, FALSE, F…</span></span>
+<span id="cb12-16"><a href="#cb12-16" tabindex="-1"></a><span class="co">#&gt; $ is_confederation        &lt;lgl&gt; FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALS…</span></span>
+<span id="cb12-17"><a href="#cb12-17" tabindex="-1"></a><span class="co">#&gt; $ is_captain              &lt;lgl&gt; FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALS…</span></span>
+<span id="cb12-18"><a href="#cb12-18" tabindex="-1"></a><span class="co">#&gt; $ is_libero               &lt;lgl&gt; FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALS…</span></span>
+<span id="cb12-19"><a href="#cb12-19" tabindex="-1"></a><span class="co">#&gt; $ set_1_is_starter        &lt;lgl&gt; FALSE, FALSE, FALSE, FALSE, TRUE, TRUE, FALSE,…</span></span>
+<span id="cb12-20"><a href="#cb12-20" tabindex="-1"></a><span class="co">#&gt; $ set_1_starting_position &lt;dbl&gt; NA, NA, NA, NA, 6, 1, NA, NA, NA, NA, 3, NA, N…</span></span>
+<span id="cb12-21"><a href="#cb12-21" tabindex="-1"></a><span class="co">#&gt; $ set_2_is_starter        &lt;lgl&gt; FALSE, FALSE, FALSE, TRUE, FALSE, TRUE, FALSE,…</span></span>
+<span id="cb12-22"><a href="#cb12-22" tabindex="-1"></a><span class="co">#&gt; $ set_2_starting_position &lt;dbl&gt; NA, NA, NA, 2, NA, 6, NA, NA, NA, NA, 5, NA, N…</span></span>
+<span id="cb12-23"><a href="#cb12-23" tabindex="-1"></a><span class="co">#&gt; $ set_3_is_starter        &lt;lgl&gt; FALSE, FALSE, FALSE, TRUE, FALSE, TRUE, FALSE,…</span></span>
+<span id="cb12-24"><a href="#cb12-24" tabindex="-1"></a><span class="co">#&gt; $ set_3_starting_position &lt;dbl&gt; NA, NA, NA, 2, NA, 6, NA, NA, NA, NA, 5, NA, N…</span></span>
+<span id="cb12-25"><a href="#cb12-25" tabindex="-1"></a><span class="co">#&gt; $ set_4_is_starter        &lt;lgl&gt; FALSE, FALSE, FALSE, TRUE, FALSE, TRUE, FALSE,…</span></span>
+<span id="cb12-26"><a href="#cb12-26" tabindex="-1"></a><span class="co">#&gt; $ set_4_starting_position &lt;dbl&gt; NA, NA, NA, 2, NA, 6, NA, NA, 4, 5, NA, NA, NA…</span></span>
+<span id="cb12-27"><a href="#cb12-27" tabindex="-1"></a><span class="co">#&gt; $ set_5_is_starter        &lt;lgl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA…</span></span>
+<span id="cb12-28"><a href="#cb12-28" tabindex="-1"></a><span class="co">#&gt; $ set_5_starting_position &lt;dbl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA…</span></span>
+<span id="cb12-29"><a href="#cb12-29" tabindex="-1"></a><span class="co">#&gt; $ team_name               &lt;chr&gt; &quot;LOVB Atlanta&quot;, &quot;LOVB Atlanta&quot;, &quot;LOVB Atlanta&quot;…</span></span>
+<span id="cb12-30"><a href="#cb12-30" tabindex="-1"></a><span class="co">#&gt; $ team_short_name         &lt;chr&gt; &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL…</span></span>
+<span id="cb12-31"><a href="#cb12-31" tabindex="-1"></a><span class="co">#&gt; $ team_code               &lt;chr&gt; &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL&quot;, &quot;ATL…</span></span>
+<span id="cb12-32"><a href="#cb12-32" tabindex="-1"></a><span class="co">#&gt; $ team_color              &lt;chr&gt; &quot;sapphire&quot;, &quot;sapphire&quot;, &quot;sapphire&quot;, &quot;sapphire&quot;…</span></span></code></pre></div>
+</div>
+<div id="team-boxscores" class="section level3">
+<h3>Team Boxscores</h3>
+<p>Use <code>load_lovb_team_boxscore</code> to access League One
+Volleyball Pro (LOVB) team boxscore data.</p>
+<div class="sourceCode" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" tabindex="-1"></a>load_lovb_team_boxscores <span class="ot">&lt;-</span> <span class="fu">load_lovb_team_boxscore</span>(<span class="dv">2025</span>)</span>
+<span id="cb13-2"><a href="#cb13-2" tabindex="-1"></a><span class="fu">glimpse</span>(load_lovb_team_boxscores)</span>
+<span id="cb13-3"><a href="#cb13-3" tabindex="-1"></a><span class="co">#&gt; Rows: 490</span></span>
+<span id="cb13-4"><a href="#cb13-4" tabindex="-1"></a><span class="co">#&gt; Columns: 28</span></span>
+<span id="cb13-5"><a href="#cb13-5" tabindex="-1"></a><span class="co">#&gt; $ match_id                 &lt;dbl&gt; 2161068, 2161068, 2161068, 2161068, 2161068, …</span></span>
+<span id="cb13-6"><a href="#cb13-6" tabindex="-1"></a><span class="co">#&gt; $ season                   &lt;dbl&gt; 2025, 2025, 2025, 2025, 2025, 2025, 2025, 202…</span></span>
+<span id="cb13-7"><a href="#cb13-7" tabindex="-1"></a><span class="co">#&gt; $ match_datetime           &lt;dttm&gt; 2025-01-09 00:30:00, 2025-01-09 00:30:00, 20…</span></span>
+<span id="cb13-8"><a href="#cb13-8" tabindex="-1"></a><span class="co">#&gt; $ team_involved            &lt;chr&gt; &quot;home&quot;, &quot;home&quot;, &quot;home&quot;, &quot;home&quot;, &quot;away&quot;, &quot;away…</span></span>
+<span id="cb13-9"><a href="#cb13-9" tabindex="-1"></a><span class="co">#&gt; $ team_name                &lt;chr&gt; &quot;LOVB Atlanta&quot;, &quot;LOVB Atlanta&quot;, &quot;LOVB Atlanta…</span></span>
+<span id="cb13-10"><a href="#cb13-10" tabindex="-1"></a><span class="co">#&gt; $ set_number               &lt;dbl&gt; 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4, 5, 1, 2, …</span></span>
+<span id="cb13-11"><a href="#cb13-11" tabindex="-1"></a><span class="co">#&gt; $ serves                   &lt;dbl&gt; 23, 25, 24, 21, 24, 27, 21, 25, 26, 24, 25, 2…</span></span>
+<span id="cb13-12"><a href="#cb13-12" tabindex="-1"></a><span class="co">#&gt; $ serve_errors             &lt;dbl&gt; 1, 1, 1, 3, 7, 5, 2, 4, 1, 4, 0, 2, 1, 1, 2, …</span></span>
+<span id="cb13-13"><a href="#cb13-13" tabindex="-1"></a><span class="co">#&gt; $ serve_aces               &lt;dbl&gt; 1, 1, 1, 1, 0, 0, 1, 1, 0, 2, 0, 3, 2, 1, 1, …</span></span>
+<span id="cb13-14"><a href="#cb13-14" tabindex="-1"></a><span class="co">#&gt; $ serve_efficiency         &lt;dbl&gt; 0.000, 0.000, 0.042, -0.095, -0.208, -0.185, …</span></span>
+<span id="cb13-15"><a href="#cb13-15" tabindex="-1"></a><span class="co">#&gt; $ attack_attempts          &lt;dbl&gt; 33, 39, 40, 28, 45, 50, 35, 35, 52, 43, 48, 3…</span></span>
+<span id="cb13-16"><a href="#cb13-16" tabindex="-1"></a><span class="co">#&gt; $ attack_errors            &lt;dbl&gt; 3, 4, 2, 1, 4, 2, 1, 2, 5, 2, 1, 1, 2, 2, 3, …</span></span>
+<span id="cb13-17"><a href="#cb13-17" tabindex="-1"></a><span class="co">#&gt; $ attack_kills             &lt;dbl&gt; 10, 14, 16, 10, 19, 19, 13, 17, 18, 14, 14, 1…</span></span>
+<span id="cb13-18"><a href="#cb13-18" tabindex="-1"></a><span class="co">#&gt; $ attack_success_ratio     &lt;dbl&gt; 0.30, 0.36, 0.40, 0.36, 0.42, 0.38, 0.37, 0.4…</span></span>
+<span id="cb13-19"><a href="#cb13-19" tabindex="-1"></a><span class="co">#&gt; $ attack_efficiency        &lt;dbl&gt; 0.182, 0.231, 0.275, 0.250, 0.333, 0.280, 0.2…</span></span>
+<span id="cb13-20"><a href="#cb13-20" tabindex="-1"></a><span class="co">#&gt; $ receptions               &lt;dbl&gt; 17, 22, 19, 20, 22, 24, 23, 18, 25, 24, 21, 2…</span></span>
+<span id="cb13-21"><a href="#cb13-21" tabindex="-1"></a><span class="co">#&gt; $ reception_errors         &lt;dbl&gt; 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 2, 1, 0, 2, …</span></span>
+<span id="cb13-22"><a href="#cb13-22" tabindex="-1"></a><span class="co">#&gt; $ positive_reception_ratio &lt;dbl&gt; 0.41, 0.50, 0.53, 0.55, 0.45, 0.50, 0.43, 0.6…</span></span>
+<span id="cb13-23"><a href="#cb13-23" tabindex="-1"></a><span class="co">#&gt; $ perfect_reception_ratio  &lt;dbl&gt; 0.06, 0.05, 0.26, 0.35, 0.18, 0.33, 0.13, 0.2…</span></span>
+<span id="cb13-24"><a href="#cb13-24" tabindex="-1"></a><span class="co">#&gt; $ block_points             &lt;dbl&gt; 0, 3, 4, 4, 1, 1, 3, 2, 3, 3, 2, 4, 3, 7, 3, …</span></span>
+<span id="cb13-25"><a href="#cb13-25" tabindex="-1"></a><span class="co">#&gt; $ block_touches            &lt;dbl&gt; 0, 4, 3, 1, 7, 7, 7, 5, 4, 2, 4, 5, 5, 2, 4, …</span></span>
+<span id="cb13-26"><a href="#cb13-26" tabindex="-1"></a><span class="co">#&gt; $ earned_points            &lt;dbl&gt; 11, 18, 21, 15, 20, 20, 17, 20, 21, 18, 16, 2…</span></span>
+<span id="cb13-27"><a href="#cb13-27" tabindex="-1"></a><span class="co">#&gt; $ net_points               &lt;dbl&gt; 7, 12, 16, 11, 8, 12, 13, 13, 14, 10, 15, 15,…</span></span>
+<span id="cb13-28"><a href="#cb13-28" tabindex="-1"></a><span class="co">#&gt; $ assists                  &lt;dbl&gt; 10, 14, 14, 9, 19, 18, 13, 15, 18, 13, 12, 12…</span></span>
+<span id="cb13-29"><a href="#cb13-29" tabindex="-1"></a><span class="co">#&gt; $ successful_digs          &lt;dbl&gt; 17, 20, 18, 13, 20, 20, 14, 12, 18, 15, 22, 1…</span></span>
+<span id="cb13-30"><a href="#cb13-30" tabindex="-1"></a><span class="co">#&gt; $ `_id`                    &lt;chr&gt; &quot;677ef813c9dc64576318ded4&quot;, &quot;677ef813c9dc6457…</span></span>
+<span id="cb13-31"><a href="#cb13-31" tabindex="-1"></a><span class="co">#&gt; $ spike_hp                 &lt;dbl&gt; 1, 1, 3, 2, 0, 3, 4, 4, 7, 3, 6, 4, 2, 3, 3, …</span></span>
+<span id="cb13-32"><a href="#cb13-32" tabindex="-1"></a><span class="co">#&gt; $ points                   &lt;dbl&gt; 6, 6, 10, 4, 6, 6, 5, 8, 9, 6, 7, 12, 5, 9, 6…</span></span></code></pre></div>
 </div>
 </div>
 

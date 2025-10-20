@@ -1,7 +1,7 @@
 Package: rvolleydata
 Title: Extract Data from Professional Volleyball Leagues in North
         America
-Version: 1.0.0
+Version: 1.1.0
 Authors@R: 
     c(person("David", "Awosoga", , "odo.awosoga@gmail.com", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-2741-5770")),
@@ -21,11 +21,11 @@ Imports: dplyr, lubridate, readr, tibble
 Suggests: knitr, rmarkdown
 VignetteBuilder: knitr
 NeedsCompilation: no
-Packaged: 2025-08-27 15:18:40 UTC; ddawosog
+Packaged: 2025-10-20 19:08:16 UTC; ddawosog
 Author: David Awosoga [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-2741-5770>),
   Matthew Chow [aut] (ORCID: <https://orcid.org/0009-0009-6045-6839>),
   Ryan Du [aut]
 Maintainer: David Awosoga <odo.awosoga@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-09-02 05:30:01 UTC
+Date/Publication: 2025-10-20 19:30:02 UTC

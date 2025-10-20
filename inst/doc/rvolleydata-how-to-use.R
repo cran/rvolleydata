@@ -39,8 +39,8 @@ load_lovb_officials <- load_lovb_officials(2025)
 glimpse(load_lovb_officials)
 
 ## ----boxscores----------------------------------------------------------------
-load_lovb_player_boxscore <- load_lovb_player_boxscore(2025)
-glimpse(load_lovb_player_boxscore)
+load_lovb_player_info <- load_lovb_player_info(2025)
+glimpse(load_lovb_player_info)
 
 ## ----team_staff---------------------------------------------------------------
 load_lovb_team_staff <- load_lovb_team_staff(2025)
@@ -49,4 +49,12 @@ glimpse(load_lovb_team_staff)
 ## ----events_log---------------------------------------------------------------
 load_lovb_events_log <- load_lovb_events_log(2025)
 glimpse(load_lovb_events_log)
+
+## ----player_boxscores---------------------------------------------------------
+load_lovb_player_boxscores <- load_lovb_player_boxscore(2025)
+glimpse(load_lovb_player_boxscores)
+
+## ----team_boxscores-----------------------------------------------------------
+load_lovb_team_boxscores <- load_lovb_team_boxscore(2025)
+glimpse(load_lovb_team_boxscores)
 
