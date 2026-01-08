@@ -15,46 +15,34 @@ library(dplyr)
 # devtools::install_github("awosoga/rvolleydata")
 
 ## ----schedule-----------------------------------------------------------------
-load_lovb_schedule <- load_lovb_schedule(2025)
-glimpse(load_lovb_schedule)
+schedule <- load_schedule("au", 2025)
+glimpse(schedule)
 
-## ----player_info--------------------------------------------------------------
-load_aupvb_player_info <- load_aupvb_player_info(2024)
-glimpse(load_aupvb_player_info)
-
-## ----leaderboards-------------------------------------------------------------
-load_aupvb_leaderboards <- load_aupvb_leaderboards(2024)
-glimpse(load_aupvb_leaderboards)
-
-## ----aupvb_pbp----------------------------------------------------------------
-load_aupvb_pbp <- load_aupvb_pbp(2024)
-glimpse(load_aupvb_pbp)
-
-## ----lovb_pbp-----------------------------------------------------------------
-load_lovb_pbp <- load_lovb_pbp(2025)
-glimpse(load_lovb_pbp)
+## ----pbp----------------------------------------------------------------------
+pbp <- load_pbp("lovb", 2025)
+glimpse(pbp)
 
 ## ----officials----------------------------------------------------------------
-load_lovb_officials <- load_lovb_officials(2025)
-glimpse(load_lovb_officials)
+officials <- load_officials("mlv", 2025)
+glimpse(officials)
 
 ## ----boxscores----------------------------------------------------------------
-load_lovb_player_info <- load_lovb_player_info(2025)
-glimpse(load_lovb_player_info)
+player_info <- load_player_info("au", 2025)
+glimpse(player_info)
 
 ## ----team_staff---------------------------------------------------------------
-load_lovb_team_staff <- load_lovb_team_staff(2025)
-glimpse(load_lovb_team_staff)
+team_staff <- load_team_staff("lovb", 2025)
+glimpse(team_staff)
 
 ## ----events_log---------------------------------------------------------------
-load_lovb_events_log <- load_lovb_events_log(2025)
-glimpse(load_lovb_events_log)
+events_log <- load_events_log("mlv", 2025)
+glimpse(events_log)
 
 ## ----player_boxscores---------------------------------------------------------
-load_lovb_player_boxscores <- load_lovb_player_boxscore(2025)
-glimpse(load_lovb_player_boxscores)
+player_boxscores <- load_player_boxscore("au", 2025)
+glimpse(player_boxscores)
 
 ## ----team_boxscores-----------------------------------------------------------
-load_lovb_team_boxscores <- load_lovb_team_boxscore(2025)
-glimpse(load_lovb_team_boxscores)
+team_boxscores <- load_team_boxscore("mlv", 2025)
+glimpse(team_boxscores)
 

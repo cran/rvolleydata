@@ -1,3 +1,24 @@
+# rvolleydata 2.0.0
+## Major changes
+
+* Deprecated all `load_league_xxx()` functions in favor of more general functions:
+  * `load_pbp(league, seasons)`
+  * `load_player_info(league, seasons)`
+  * `load_events_log(league, seasons)`
+  * `load_officials(league, seasons)`
+  * `load_schedule(league, seasons)`
+  * `load_team_staff(league, seasons)`
+  * `load_team_boxscore(league, seasons)`
+  * `load_player_boxscore(league, seasons)`
+  
+## Minor changes
+* Updated AU data to match structure of MLV and LOVB.
+  
+# rvolleydata 1.1.1
+## Patches
+* Correct the documentation for different functions
+* Fixed the `load_mlv_schedule()` function
+
 # rvolleydata 1.1.0
 ## Minor changes
 * Added `load_xxx_player_boxscore()` and `load_xxx_team_boxscore()` functions for
