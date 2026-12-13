@@ -17,7 +17,7 @@ The goal of `rvolleydata` is to help people access clean and tidy data
 from [League One Volleyball Pro (LOVB)](https://www.lovb.com/),
 [Athletes Unlimited Pro Volleyball
 (AU)](https://auprosports.com/volleyball/), and [Major League Volleyball
-(MLV)](https://provolleyball.com/) leagues.
+(MLV)](https://mlvb.com/) leagues.
 
 ## Installations
 
@@ -41,7 +41,7 @@ devtools::install_github("awosoga/rvolleydata")
 
 Please refer to the [package
 vignette](https://awosoga.github.io/rvolleydata/articles/rvolleydata-how-to-use)
-for more information on how to use this library.
+for more information on how to use this library. For those who prefer to program in Python, [pyvolleydata](https://pyvolleydata.readthedocs.io/en/latest/) has complete function parity with this package.
 
 ## Note
 
@@ -52,5 +52,5 @@ structures.
 
 ## Acknowledgement
 
-A big thanks to [Rebecca Lai](https://www.rebeccalai.net) for the
+A big thanks to [Rebecca Lai](https://rebeccalai.net) for the
 awesome logo design!
